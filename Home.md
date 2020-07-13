@@ -8,3 +8,5 @@ I have a lot of old Poser content and thought it would be nifty to resurrect thi
 
 # To INSTALL
 Please rename the folder from Blender-PT2 to just PT2 and then import as any other Blender add-on
+
+The [old Blender3D Club Wiki Page](https://web.archive.org/web/20121205072348/http://blender3dclub.com/posertools/installation.php) is on the Wayback machine.
