@@ -1,4 +1,4 @@
-#There are two kinds of materials in Poser files
+# There are two kinds of materials in Poser files
 ## Poser 4 materials
 ```
 Poser Property                           Blender Principled BSDF Shader
