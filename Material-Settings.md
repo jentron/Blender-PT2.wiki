@@ -25,3 +25,5 @@ Poser Property                           Blender Principled BSDF Shader
 
 ## Poser 5+ shader tree materials
 Poser uses a shader tree similar to, but very different from, Blender's Cycles/Eevee node based shader
+
+## Poser 11? introduced a "Physical Surface" node similar to Blender's Principled BDSF shader. It may be possible to export the Principled BDSF directly to a pp2 without too much effort.
