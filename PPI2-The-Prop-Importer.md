@@ -1,0 +1,1 @@
+The prop importer imports Props (pp2 files) and some Hair (hr2 files). It also loads materials and textures (if it can find them) and the associated morphs! Look under the Blender shape-key entry on the Object Data tab. External morphs are not (yet) supported.
