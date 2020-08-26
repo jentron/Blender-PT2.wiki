@@ -21,10 +21,10 @@ Poser Property                           Blender Principled BSDF Shader
   ReflectionColor 1 1 1 1               
   reflectionStrength 1                  ### TODO: roughness = 1-reflectionStrength
 ```
+Poser 3 and below uses just a subset of these entries
 
-
-## Poser 5+ shader tree materials
+## Poser 5+ Shader Tree materials
 Poser uses a shader tree similar to, but very different from, Blender's Cycles/Eevee node based shader
 
 ## Poser 11 
-Integrated the Cycles rendering engine and introduced a "Physical Surface" node similar to Blender's Principled BDSF shader. As well as other shader nodes familiar to Blender users. It may be possible to export the Principled BDSF directly to a Poser format without too much effort.
+Integrated the Cycles rendering engine and introduced a "Physical Surface" node similar to Blender's Principled BDSF shader, as well as other shader nodes familiar to Blender users. It may be possible to export the Principled BDSF directly to a Poser format without too much effort.
