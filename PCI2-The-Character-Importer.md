@@ -3,9 +3,9 @@
 It also loads materials and textures (if it can find them) and the associated morphs!
 Look under the Blender shape-key entry on the Object Data tab. External morphs are not (yet) supported.
 
-Poser 4 Scale: 1 PNU = 8 feet (or 96 inches/2.43 meters) Posette is 1.72564 m tall
-Dr Geep Scale: 1 PNU = 8 feet 4 inches (or 100 inches/2.54 meters) Posette is 1.79754 m tall
-Poser 6+ Scale: 1 PNU = 8.6 feet (or 103.2 inches/2.62 meters) Posette is 1.85506 m tall
+* Poser 4 Scale: 1 PNU = 8 feet (or 96 inches/2.43 meters) Posette is 1.72564 m tall
+* Dr Geep Scale: 1 PNU = 8 feet 4 inches (or 100 inches/2.54 meters) Posette is 1.79754 m tall
+* Poser 6+ Scale: 1 PNU = 8.6 feet (or 103.2 inches/2.62 meters) Posette is 1.85506 m tall
 
 An armature based on the bones settings is created, along with a crude weight painting
 
